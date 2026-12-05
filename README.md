@@ -1,2 +1,0 @@
-# wcs-frontend
-wcs-frontend
