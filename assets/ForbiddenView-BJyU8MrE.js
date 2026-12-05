@@ -1,0 +1,1 @@
+import{bT as o,o as r,c as s,e}from"./index-2z6Sapqk.js";const a={},d={class:"forbidden-page"};function t(c,n){return r(),s("main",d,[...n[0]||(n[0]=[e("div",{class:"forbidden-code","aria-hidden":"true"}," 403 ",-1),e("h1",null," 无权访问 ",-1),e("p",null," 当前账号没有访问此页面的权限，请联系管理员。 ",-1)])])}const l=o(a,[["render",t]]);export{l as default};
