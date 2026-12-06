@@ -1,2 +1,0 @@
-const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/browser-BycFynUf.js","assets/dictionaries-D1ZTVpK6.js","assets/index-Cqsf-sCs.js","assets/index-BJvFoC1l.css","assets/area-CktBMkat.js","assets/execution-steps-CaeJ5rjk.js"])))=>i.map(i=>d[i]);
-import{a as o,_ as a}from"./index-Cqsf-sCs.js";async function s(){if(!o.useMock)return;const{worker:r}=await a(async()=>{const{worker:t}=await import("./browser-BycFynUf.js");return{worker:t}},__vite__mapDeps([0,1,2,3,4,5]));await r.start({serviceWorker:{url:"/mockServiceWorker.js"}})}export{s as startMocks};
