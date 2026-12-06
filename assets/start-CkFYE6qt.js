@@ -1,2 +1,0 @@
-const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/browser-D3k2nVS_.js","assets/dictionaries-4ryrr2VE.js"])))=>i.map(i=>d[i]);
-import{a as o,_ as e}from"./index-2z6Sapqk.js";async function s(){if(!o.useMock)return;const{worker:r}=await e(async()=>{const{worker:t}=await import("./browser-D3k2nVS_.js");return{worker:t}},__vite__mapDeps([0,1]));await r.start({serviceWorker:{url:"/wcs-frontend/mockServiceWorker.js"}})}export{s as startMocks};

@@ -1,0 +1,5 @@
+function d(i){return`"${(/^[=+@-]/.test(i)?`'${i}`:i).replace(/"/g,'""')}"`}function m(i,s,f){const u=[s,...f].map(r=>r.map(d).join(",")).join(`\r
+`),l=new Blob(["\uFEFF",u],{type:"text/csv;charset=utf-8;"}),e=URL.createObjectURL(l),o=document.createElement("a");o.href=e,o.download=i,o.click(),window.setTimeout(()=>URL.revokeObjectURL(e),1e3)}function E(i){const s=i.replace(/^\uFEFF/,""),f=[],u=[];let l=[],e="",o=!1,r=!1,a=0,c=1,w=1;function h(){l.push(e),e="",r=!1}function p(){h(),l.every(n=>n.trim()==="")?a+=1:(f.push(l),u.push(w)),l=[]}for(let n=0;n<s.length;n+=1){const t=s[n];if(o){t==='"'?s[n+1]==='"'?(e+='"',n+=1):(o=!1,r=!0):(e+=t,t===`
+`&&(c+=1));continue}if(t==='"'){if(e.length>0||r)throw new Error(`第 ${c} 行存在位置错误的引号`);o=!0;continue}if(t===","){h();continue}if(t==="\r"||t===`
+`){t==="\r"&&s[n+1]===`
+`&&(n+=1),p(),c+=1,w=c;continue}if(r&&t.trim()!=="")throw new Error(`第 ${c} 行引号后存在多余内容`);r||(e+=t)}if(o)throw new Error(`第 ${c} 行引号未闭合`);return(l.length>0||e.length>0||r)&&p(),{rows:f,rowNumbers:u,skippedEmptyRows:a}}export{m as d,E as p};

@@ -1,0 +1,1 @@
+const r=new Intl.NumberFormat("zh-CN",{maximumFractionDigits:0});function i(t){return!t||!t.trim()?"—":t.replace("T"," ").replace(/([+-]\d{2}:\d{2}|Z)$/,"").slice(0,19)}function n(t){return t==null||!Number.isFinite(t)?"—":r.format(t)}function o(t){return t==null||t.trim()===""?"—":t}export{o as a,i as b,n as f};

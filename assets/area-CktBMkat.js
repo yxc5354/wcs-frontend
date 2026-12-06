@@ -1,0 +1,1 @@
+const o={"pallet-storage":"托盘存储区","bin-storage":"料箱存储区","rack-storage":"货架存储区","empty-pallet":"托盘空置区","inbound-conveyor":"输送线入货区","outbound-conveyor":"输送线出货区",buffer:"缓存区",loading:"装卸货区"};export{o as A};
